@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/cart/addToCart.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/category.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/cart/cart.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/dao/BookDAO.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/index.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/cart/checkout.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/dao/DBConnect.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/account/logout.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/search.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/admin/addBook.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/css/cart.css</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/book-detail.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/admin/deleteBook.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/css/category.css</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/dao/UserDAO.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/model/User.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/cart/buyNow.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/controller/BookController.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/model/Order.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/admin/header.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/admin/dashboard.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/account/register.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/controller/UserController.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/admin/editBook.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/cart/removeFromCart.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/dao/CategoryDAO.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/account/login.jsp</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/css/style.css</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/model/Contact.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/controller/CartController.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/model/Category.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/model/Book.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/src/java/dao/ContactDAO.java</file>
+            <file>file:/D:/lapTrinhWeb/BookStoreWeb/web/contact.jsp</file>
+        </group>
+    </open-files>
+</project-private>
